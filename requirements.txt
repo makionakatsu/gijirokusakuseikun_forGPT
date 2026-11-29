@@ -1,5 +1,5 @@
 openai
-streamlit ==1.22.0
+streamlit ==1.67.0
 pydub
 numpy
 ffmpeg-python
